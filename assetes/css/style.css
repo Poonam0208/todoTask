@@ -1,0 +1,7 @@
+body{
+    background-color: #dddd;
+}
+
+#todoContainer li{
+    font-size: 25px;
+}
